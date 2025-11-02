@@ -1,0 +1,126 @@
+{
+  "color": {
+    "background": {
+      "pureBlack": { "value": "#000000", "type": "color", "description": "Hero sections, OLED optimization" },
+      "nearBlack": { "value": "#0a0a0a", "type": "color", "description": "Main page background" },
+      "darkSurface": { "value": "#141414", "type": "color", "description": "Elevated cards, modals (Level 1)" },
+      "hoverSurface": { "value": "#1e1e1e", "type": "color", "description": "Interactive states, active elements (Level 2)" },
+      "tooltipSurface": { "value": "#282828", "type": "color", "description": "Tooltips, popovers (Level 3)" }
+    },
+    "text": {
+      "primary": { "value": "#e4e4e7", "type": "color", "description": "Zinc-200, headlines, body text (15.2:1 AAA)" },
+      "secondary": { "value": "#a1a1aa", "type": "color", "description": "Zinc-400, descriptions, labels (8.9:1 AAA)" },
+      "tertiary": { "value": "#71717a", "type": "color", "description": "Zinc-500, captions, metadata (5.2:1 AA)" }
+    },
+    "accent": {
+      "primary": { "value": "#3b82f6", "type": "color", "description": "Blue-500, CTAs, links, active states" },
+      "hover": { "value": "#60a5fa", "type": "color", "description": "Blue-400, hover states" },
+      "glow": { "value": "rgba(59, 130, 246, 0.5)", "type": "color", "description": "Glow effects, focus rings (50% opacity)" },
+      "subtle": { "value": "rgba(59, 130, 246, 0.1)", "type": "color", "description": "Backgrounds, borders (10% opacity)" }
+    },
+    "semantic": {
+      "success": { "value": "#22c55e", "type": "color", "description": "Green-500" },
+      "warning": { "value": "#f59e0b", "type": "color", "description": "Amber-500" },
+      "error": { "value": "#ef4444", "type": "color", "description": "Red-500" }
+    },
+    "border": {
+      "subtle": { "value": "rgba(255, 255, 255, 0.1)", "type": "color", "description": "Card outlines, separators" },
+      "moderate": { "value": "rgba(255, 255, 255, 0.15)", "type": "color", "description": "Hover states, emphasis" },
+      "strong": { "value": "rgba(255, 255, 255, 0.2)", "type": "color", "description": "Focus states, active" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": {
+        "value": "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
+        "type": "fontFamily",
+        "description": "All UI text, body, headlines"
+      },
+      "display": {
+        "value": "'Outfit', 'Inter', sans-serif",
+        "type": "fontFamily",
+        "description": "Hero headlines, section titles (optional)"
+      },
+      "monospace": {
+        "value": "'JetBrains Mono', 'Fira Code', monospace",
+        "type": "fontFamily",
+        "description": "Code snippets, technical values"
+      }
+    },
+    "fontSize": {
+      "hero": { "value": "56px", "type": "dimension", "description": "H1 landing hero (36px mobile)" },
+      "headline": { "value": "36px", "type": "dimension", "description": "H2 section headers (24px mobile)" },
+      "subhead": { "value": "24px", "type": "dimension", "description": "H3 card titles (20px mobile)" },
+      "bodyLarge": { "value": "18px", "type": "dimension", "description": "Intro paragraphs" },
+      "body": { "value": "16px", "type": "dimension", "description": "Standard text" },
+      "small": { "value": "14px", "type": "dimension", "description": "Captions, labels, code" }
+    },
+    "fontWeight": {
+      "regular": { "value": "400", "type": "number", "description": "Body text (lighter for dark mode)" },
+      "medium": { "value": "500", "type": "number", "description": "Optional intermediate weight" },
+      "semibold": { "value": "600", "type": "number", "description": "Subheads, card titles" },
+      "bold": { "value": "700", "type": "number", "description": "Hero headlines only" }
+    },
+    "lineHeight": {
+      "hero": { "value": "1.1", "type": "number" },
+      "headline": { "value": "1.2", "type": "number" },
+      "subhead": { "value": "1.3", "type": "number" },
+      "body": { "value": "1.5", "type": "number" },
+      "bodyLarge": { "value": "1.6", "type": "number" },
+      "code": { "value": "1.4", "type": "number" }
+    },
+    "letterSpacing": {
+      "hero": { "value": "-0.02em", "type": "dimension" },
+      "headline": { "value": "-0.01em", "type": "dimension" },
+      "normal": { "value": "0", "type": "dimension" },
+      "small": { "value": "0.01em", "type": "dimension" }
+    }
+  },
+  "spacing": {
+    "xs": { "value": "4px", "type": "dimension", "description": "Icon padding, micro-spacing" },
+    "sm": { "value": "8px", "type": "dimension", "description": "Inline spacing, tight gaps" },
+    "md": { "value": "16px", "type": "dimension", "description": "Element gaps, card inner spacing" },
+    "lg": { "value": "24px", "type": "dimension", "description": "Card padding (compact)" },
+    "xl": { "value": "32px", "type": "dimension", "description": "Card padding (standard)" },
+    "2xl": { "value": "48px", "type": "dimension", "description": "Section margins" },
+    "3xl": { "value": "64px", "type": "dimension", "description": "Large section spacing" },
+    "4xl": { "value": "96px", "type": "dimension", "description": "Hero section padding" },
+    "5xl": { "value": "128px", "type": "dimension", "description": "Extra large section spacing" }
+  },
+  "borderRadius": {
+    "small": { "value": "8px", "type": "dimension", "description": "Buttons, small cards" },
+    "medium": { "value": "12px", "type": "dimension", "description": "Standard buttons, inputs" },
+    "large": { "value": "16px", "type": "dimension", "description": "Cards, modals" },
+    "xl": { "value": "24px", "type": "dimension", "description": "Hero cards, feature sections" }
+  },
+  "boxShadow": {
+    "buttonGlow": {
+      "value": "0 0 20px rgba(59, 130, 246, 0.5), 0 0 40px rgba(59, 130, 246, 0.3)",
+      "type": "shadow",
+      "description": "Primary button hover glow effect"
+    },
+    "cardElevation": {
+      "value": "0 0 0 1px rgba(255, 255, 255, 0.1), 0 4px 12px rgba(0, 0, 0, 0.5)",
+      "type": "shadow",
+      "description": "Elevated cards (replaces drop shadow)"
+    },
+    "iconGlow": {
+      "value": "drop-shadow(0 0 8px rgba(59, 130, 246, 0.6))",
+      "type": "shadow",
+      "description": "Interactive icons glow (use as filter)"
+    }
+  },
+  "animation": {
+    "duration": {
+      "fast": { "value": "150ms", "type": "duration", "description": "Button hover, icon changes" },
+      "standard": { "value": "250ms", "type": "duration", "description": "Card elevation, transitions" },
+      "slow": { "value": "400ms", "type": "duration", "description": "Modals, side panels" },
+      "glowPulse": { "value": "2000ms", "type": "duration", "description": "Subtle pulsing effects" }
+    },
+    "easing": {
+      "out": { "value": "ease-out", "type": "string", "description": "Preferred easing (90% use)" },
+      "inOut": { "value": "ease-in-out", "type": "string", "description": "Smooth transitions" },
+      "sharp": { "value": "cubic-bezier(0.4, 0.0, 0.2, 1)", "type": "string", "description": "Sharp acceleration" }
+    }
+  }
+}

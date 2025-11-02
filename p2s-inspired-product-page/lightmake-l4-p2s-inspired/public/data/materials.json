@@ -1,0 +1,146 @@
+{
+  "categories": [
+    "All Materials",
+    "Engineering Thermoplastics",
+    "Carbon Fiber Composites",
+    "Metal-Filled",
+    "High-Temperature",
+    "Biocompatible",
+    "Specialized"
+  ],
+  "materials": [
+    {
+      "id": "peek",
+      "name": "PEEK (Polyetheretherketone)",
+      "category": "Engineering Thermoplastics",
+      "subcategory": "High-Temperature",
+      "description": "Aerospace-grade semi-crystalline thermoplastic with exceptional mechanical and chemical resistance properties.",
+      "specifications": {
+        "nozzle_temp": "360-400°C",
+        "bed_temp": "120-150°C",
+        "tensile_strength": "90-100 MPa",
+        "flexural_modulus": "3.6 GPa",
+        "heat_deflection": "160°C",
+        "chemical_resistance": "Excellent"
+      },
+      "applications": ["Aerospace Components", "Medical Implants", "Automotive Parts", "Oil & Gas"],
+      "certifications": ["FDA Approved", "ISO 10993", "Aerospace Grade"],
+      "availability": "In Stock",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "pekk",
+      "name": "PEKK (Polyetherketoneketone)",
+      "category": "Engineering Thermoplastics",
+      "subcategory": "High-Temperature",
+      "description": "Superior chemical resistance and high-temperature performance for demanding industrial applications.",
+      "specifications": {
+        "nozzle_temp": "350-390°C",
+        "bed_temp": "130-160°C",
+        "tensile_strength": "105 MPa",
+        "flexural_modulus": "4.2 GPa",
+        "heat_deflection": "162°C",
+        "chemical_resistance": "Excellent"
+      },
+      "applications": ["Chemical Processing", "Aerospace", "Electronics", "Industrial Equipment"],
+      "certifications": ["Chemical Resistant", "Aerospace Certified"],
+      "availability": "In Stock",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "carbon-peek",
+      "name": "Carbon Fiber PEEK",
+      "category": "Carbon Fiber Composites",
+      "subcategory": "High-Performance",
+      "description": "PEEK reinforced with carbon fiber for ultimate strength-to-weight ratio.",
+      "specifications": {
+        "nozzle_temp": "370-410°C",
+        "bed_temp": "130-160°C",
+        "tensile_strength": "175 MPa",
+        "flexural_modulus": "12 GPa",
+        "heat_deflection": "280°C",
+        "chemical_resistance": "Excellent"
+      },
+      "applications": ["Aerospace Structures", "Satellite Components", "Racing", "Defense"],
+      "certifications": ["Aerospace Grade", "Lightweight Certified"],
+      "availability": "In Stock",
+      "difficulty": "Expert"
+    },
+    {
+      "id": "ultem-9085",
+      "name": "ULTEM 9085 (PEI)",
+      "category": "Engineering Thermoplastics",
+      "subcategory": "High-Temperature",
+      "description": "High-performance thermoplastic with FST rating for aerospace and transportation.",
+      "specifications": {
+        "nozzle_temp": "340-380°C",
+        "bed_temp": "145-165°C",
+        "tensile_strength": "72 MPa",
+        "flexural_modulus": "2.9 GPa",
+        "heat_deflection": "153°C",
+        "chemical_resistance": "Excellent"
+      },
+      "applications": ["Aircraft Interiors", "Transportation", "Electronics Housings"],
+      "certifications": ["FST Rating", "Aerospace Approved", "UL94 V-0"],
+      "availability": "In Stock",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "carbon-pa12",
+      "name": "Carbon Fiber PA12",
+      "category": "Carbon Fiber Composites",
+      "subcategory": "Production-Grade",
+      "description": "Nylon 12 with carbon fiber reinforcement for production durability and stiffness.",
+      "specifications": {
+        "nozzle_temp": "265-285°C",
+        "bed_temp": "80-100°C",
+        "tensile_strength": "85 MPa",
+        "flexural_modulus": "6.5 GPa",
+        "heat_deflection": "95°C",
+        "chemical_resistance": "Good"
+      },
+      "applications": ["Tooling & Fixtures", "End-Use Parts", "Industrial Equipment", "Automotive"],
+      "certifications": ["Production Certified"],
+      "availability": "In Stock",
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "psu-polysulfone",
+      "name": "PSU (Polysulfone)",
+      "category": "Engineering Thermoplastics",
+      "subcategory": "Biocompatible",
+      "description": "Medical-grade transparent thermoplastic with high heat resistance and biocompatibility.",
+      "specifications": {
+        "nozzle_temp": "330-370°C",
+        "bed_temp": "130-150°C",
+        "tensile_strength": "70 MPa",
+        "flexural_modulus": "2.7 GPa",
+        "heat_deflection": "174°C",
+        "chemical_resistance": "Excellent"
+      },
+      "applications": ["Medical Devices", "Food Processing", "Laboratory Equipment"],
+      "certifications": ["ISO 10993", "FDA Compliant", "USP Class VI"],
+      "availability": "In Stock",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "stainless-316l",
+      "name": "Stainless Steel 316L Filled",
+      "category": "Metal-Filled",
+      "subcategory": "Corrosion Resistant",
+      "description": "PLA matrix with 316L stainless steel particles for metallic finish and properties.",
+      "specifications": {
+        "nozzle_temp": "220-250°C",
+        "bed_temp": "45-60°C",
+        "tensile_strength": "38 MPa",
+        "density": "2.9 g/cm³",
+        "metal_content": "88%",
+        "finish": "Polishable"
+      },
+      "applications": ["Prototypes", "Display Models", "Art & Design", "Props"],
+      "certifications": ["Metal-Like Finish"],
+      "availability": "In Stock",
+      "difficulty": "Intermediate"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* P2S-Inspired Dark Mode Design System */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Dark Background Hierarchy */
+    --color-pure-black: #000000;
+    --color-near-black: #0a0a0a;
+    --color-dark-surface: #141414;
+    --color-hover-surface: #1e1e1e;
+    --color-tooltip-surface: #282828;
+    
+    /* Text Colors */
+    --color-text-primary: #e4e4e7;
+    --color-text-secondary: #a1a1aa;
+    --color-text-tertiary: #71717a;
+    
+    /* Accent Colors */
+    --color-accent-primary: #3b82f6;
+    --color-accent-hover: #60a5fa;
+    --color-accent-glow: rgba(59, 130, 246, 0.5);
+    --color-accent-subtle: rgba(59, 130, 246, 0.1);
+    
+    /* Semantic Colors */
+    --color-success: #22c55e;
+    --color-warning: #f59e0b;
+    --color-error: #ef4444;
+    
+    /* Border Colors */
+    --color-border-subtle: rgba(255, 255, 255, 0.1);
+    --color-border-moderate: rgba(255, 255, 255, 0.15);
+    --color-border-strong: rgba(255, 255, 255, 0.2);
+    
+    /* Border Radius */
+    --radius-small: 8px;
+    --radius-medium: 12px;
+    --radius-large: 16px;
+    --radius-xl: 24px;
+    
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 64px;
+    --spacing-4xl: 96px;
+    --spacing-5xl: 128px;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-near-black text-text-primary;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom Utility Classes */
+@layer utilities {
+  /* Background Colors */
+  .bg-pure-black { background-color: var(--color-pure-black); }
+  .bg-near-black { background-color: var(--color-near-black); }
+  .bg-dark-surface { background-color: var(--color-dark-surface); }
+  .bg-hover-surface { background-color: var(--color-hover-surface); }
+  
+  /* Text Colors */
+  .text-text-primary { color: var(--color-text-primary); }
+  .text-text-secondary { color: var(--color-text-secondary); }
+  .text-text-tertiary { color: var(--color-text-tertiary); }
+  .text-accent-primary { color: var(--color-accent-primary); }
+  .text-accent-hover { color: var(--color-accent-hover); }
+  
+  /* Accent Colors */
+  .text-success { color: var(--color-success); }
+  .text-warning { color: var(--color-warning); }
+  .text-error { color: var(--color-error); }
+  
+  /* Border Colors */
+  .border-border-subtle { border-color: var(--color-border-subtle); }
+  .border-border-moderate { border-color: var(--color-border-moderate); }
+  .border-border-strong { border-color: var(--color-border-strong); }
+  
+  /* Background Colors */
+  .bg-accent-primary { background-color: var(--color-accent-primary); }
+  .bg-accent-hover { background-color: var(--color-accent-hover); }
+  .bg-accent-subtle { background-color: var(--color-accent-subtle); }
+  .bg-accent-glow { background-color: var(--color-accent-glow); }
+  
+  /* Glass Effect */
+  .backdrop-blur-md {
+    backdrop-filter: blur(12px);
+  }
+  
+  /* Glow Effects */
+  .glow {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5), 0 0 40px rgba(59, 130, 246, 0.3);
+  }
+  
+  .glow-subtle {
+    filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.6));
+  }
+  
+  /* Animations */
+  .animate-bounce {
+    animation: bounce 2s infinite;
+  }
+  
+  .animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  @keyframes bounce {
+    0%, 100% {
+      transform: translateY(-25%);
+      animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+    }
+    50% {
+      transform: none;
+      animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+    }
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: .5;
+    }
+  }
+}
+
+/* Image Optimization */
+img {
+  object-position: top;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus Styles for Accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--color-accent-primary);
+  outline-offset: 2px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-near-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-moderate);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-primary);
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Belt vs Linear Motor Comparison Animations */
+@keyframes beltJitter {
+  0%, 100% { 
+    transform: translateY(0px); 
+  }
+  25% { 
+    transform: translateY(-2px); 
+  }
+  75% { 
+    transform: translateY(2px); 
+  }
+}
+
+@keyframes magneticWave {
+  0%, 100% { 
+    opacity: 0.3; 
+    transform: scaleX(1); 
+  }
+  50% { 
+    opacity: 0.8; 
+    transform: scaleX(1.1); 
+  }
+}
+
+@keyframes beltWear {
+  0%, 100% { 
+    background-color: rgb(220 38 38 / 0.6); 
+  }
+  50% { 
+    background-color: rgb(239 68 68 / 0.8); 
+  }
+}
+
+@keyframes motorPrecision {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3); 
+  }
+  50% { 
+    box-shadow: 0 0 40px rgba(59, 130, 246, 0.6); 
+  }
+}
+
+@keyframes phaseShifting {
+  0% { 
+    opacity: 1; 
+    transform: scale(1); 
+  }
+  33% { 
+    opacity: 0.7; 
+    transform: scale(1.1); 
+  }
+  66% { 
+    opacity: 0.4; 
+    transform: scale(0.9); 
+  }
+  100% { 
+    opacity: 1; 
+    transform: scale(1); 
+  }
+}
+
+/* Belt Animation Classes */
+.belt-animation {
+  animation: beltJitter 1.5s infinite ease-in-out;
+}
+
+.belt-wear {
+  animation: beltWear 2s infinite ease-in-out;
+}
+
+/* Magnetic Field Animations */
+.magnetic-field {
+  animation: magneticWave 1.5s infinite ease-in-out;
+}
+
+.motor-precision {
+  animation: motorPrecision 2s infinite ease-in-out;
+}
+
+/* Phase Indicator Animations */
+.phase-indicator {
+  animation: phaseShifting 3s infinite ease-in-out;
+}
+
+.phase-indicator:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.phase-indicator:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.phase-indicator:nth-child(3) {
+  animation-delay: 0.6s;
+}

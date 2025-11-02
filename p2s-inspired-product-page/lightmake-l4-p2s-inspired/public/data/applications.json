@@ -1,0 +1,89 @@
+{
+  "featured": {
+    "industry": "Aerospace Manufacturing",
+    "application": "Critical Engine Components",
+    "client": "AeroTech Solutions",
+    "metrics": {
+      "accuracy": "99.97%",
+      "time_reduction": "75%",
+      "annual_savings": "$2.1M"
+    },
+    "description": "Multi-head simultaneous printing of complex geometries for aerospace-grade engine components, achieving unprecedented precision and production speed. L4's 4-head system allows parallel manufacturing of critical parts with consistent tolerances.",
+    "image": "/images/case-studies/aerospace-precision.jpg",
+    "details": "AeroTech Solutions transformed their prototyping workflow by implementing L4's multi-head technology, reducing lead times from weeks to days while maintaining aerospace-grade quality standards."
+  },
+  "grid_cases": [
+    {
+      "industry": "Medical Device",
+      "application": "Surgical Instrument Prototypes",
+      "key_benefit": "Biocompatible materials capability",
+      "image": "/images/applications/medical-instruments.jpg",
+      "description": "FDA-compliant biocompatible material printing for medical device prototyping and custom surgical instruments.",
+      "metrics": {
+        "compliance": "FDA 510(k)",
+        "material": "USP Class VI",
+        "precision": "±0.02mm"
+      }
+    },
+    {
+      "industry": "Automotive",
+      "application": "Custom Tooling & Fixtures",
+      "key_benefit": "Carbon fiber composite strength",
+      "image": "/images/applications/automotive-tooling.jpg",
+      "description": "High-strength carbon fiber tooling for automotive production lines, withstanding industrial environments.",
+      "metrics": {
+        "strength": "175 MPa",
+        "temperature": "150°C",
+        "lifespan": "10,000+ cycles"
+      }
+    },
+    {
+      "industry": "Research Institution",
+      "application": "Academic Material Testing",
+      "key_benefit": "Engineering-grade material range",
+      "image": "/images/applications/research-lab.jpg",
+      "description": "Advanced materials research with 40+ engineering-grade filaments for academic and industrial research.",
+      "metrics": {
+        "materials": "40+ types",
+        "temperature": "Up to 400°C",
+        "applications": "Multi-disciplinary"
+      }
+    },
+    {
+      "industry": "Production Manufacturing",
+      "application": "End-Use Parts Production",
+      "key_benefit": "Multi-head volume scalability",
+      "image": "/images/applications/production-parts.jpg",
+      "description": "Scalable end-use part production with simultaneous 4-head printing for volume manufacturing.",
+      "metrics": {
+        "throughput": "5x faster",
+        "consistency": "99.8%",
+        "cost_reduction": "60%"
+      }
+    },
+    {
+      "industry": "Custom Engineering",
+      "application": "Prototype Development",
+      "key_benefit": "Rapid iteration capability",
+      "image": "/images/applications/custom-engineering.jpg",
+      "description": "Accelerated prototype development cycles with multi-material and multi-head printing capabilities.",
+      "metrics": {
+        "iteration_speed": "3x faster",
+        "materials": "Multi-material",
+        "complexity": "High-geometry"
+      }
+    },
+    {
+      "industry": "Materials Testing",
+      "application": "Advanced Material Validation",
+      "key_benefit": "High-temperature capability",
+      "image": "/images/applications/materials-testing.jpg",
+      "description": "High-temperature material testing and validation with PEEK, PEKK, and specialized engineering polymers.",
+      "metrics": {
+        "temperature": "400°C max",
+        "materials": "PEEK/PEKK",
+        "standards": "ASTM/ISO certified"
+      }
+    }
+  ]
+}

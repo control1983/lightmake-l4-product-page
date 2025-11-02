@@ -1,0 +1,389 @@
+{
+  "color": {
+    "primary": {
+      "50": { "value": "#eff6ff" },
+      "100": { "value": "#dbeafe" },
+      "500": { "value": "#3b82f6" },
+      "700": { "value": "#1d4ed8" },
+      "900": { "value": "#1e3a8a" }
+    },
+    "trust": {
+      "blue": { "value": "#60a5fa" },
+      "success-light": { "value": "#34d399" },
+      "success-dark": { "value": "#047857" },
+      "warning": { "value": "#fbbf24" },
+      "social-gold": { "value": "#f59e0b" }
+    },
+    "phase2": {
+      "advantage": { "value": "#10b981" },
+      "competitive": { "value": "#f59e0b" },
+      "industry-aerospace": { "value": "#8b5cf6" },
+      "industry-medical": { "value": "#ec4899" },
+      "industry-automotive": { "value": "#f97316" },
+      "video-accent": { "value": "#06b6d4" },
+      "calculator-primary": { "value": "#3b82f6" },
+      "database-filter": { "value": "#6366f1" },
+      "comparison-winner": { "value": "#22c55e" },
+      "comparison-neutral": { "value": "#64748b" },
+      "scheduler-available": { "value": "#10b981" },
+      "scheduler-busy": { "value": "#ef4444" }
+    },
+    "neutral": {
+      "50": { "value": "#f9fafb" },
+      "100": { "value": "#f3f4f6" },
+      "400": { "value": "#9ca3af" },
+      "600": { "value": "#4b5563" },
+      "800": { "value": "#1f2937" },
+      "900": { "value": "#111827" },
+      "950": { "value": "#030712" }
+    },
+    "background": {
+      "primary": { "value": "#000000" },
+      "secondary": { "value": "#0a0a0a" },
+      "elevated": { "value": "#1a1a1a" },
+      "video-overlay": { "value": "rgba(0, 0, 0, 0.8)" },
+      "calculator-panel": { "value": "#111827" },
+      "database-card": { "value": "#1f2937" },
+      "comparison-cell": { "value": "#374151" },
+      "scheduler-slot": { "value": "#1e293b" }
+    },
+    "semantic": {
+      "success": { "value": "#34d399" },
+      "error": { "value": "#ef4444" },
+      "warning": { "value": "#fbbf24" },
+      "info": { "value": "#3b82f6" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": { "value": "'Inter', system-ui, sans-serif" },
+      "display": { "value": "'Space Grotesk', sans-serif" },
+      "mono": { "value": "'JetBrains Mono', monospace" }
+    },
+    "fontSize": {
+      "xs": { "value": "12px" },
+      "sm": { "value": "14px" },
+      "base": { "value": "16px" },
+      "lg": { "value": "18px" },
+      "xl": { "value": "20px" },
+      "2xl": { "value": "24px" },
+      "3xl": { "value": "30px" },
+      "4xl": { "value": "36px" },
+      "5xl": { "value": "48px" },
+      "6xl": { "value": "60px" },
+      "metric": { "value": "32px" },
+      "badge": { "value": "11px" },
+      "calculator-input": { "value": "18px" },
+      "calculator-result": { "value": "28px" },
+      "comparison-header": { "value": "16px" },
+      "comparison-cell": { "value": "14px" },
+      "video-caption": { "value": "13px" },
+      "database-title": { "value": "15px" },
+      "scheduler-time": { "value": "14px" }
+    },
+    "fontWeight": {
+      "light": { "value": "300" },
+      "normal": { "value": "400" },
+      "medium": { "value": "500" },
+      "semibold": { "value": "600" },
+      "bold": { "value": "700" }
+    },
+    "lineHeight": {
+      "tight": { "value": "1.3" },
+      "normal": { "value": "1.4" },
+      "relaxed": { "value": "1.5" },
+      "loose": { "value": "1.6" }
+    },
+    "letterSpacing": {
+      "tight": { "value": "-0.02em" },
+      "normal": { "value": "0" },
+      "wide": { "value": "0.05em" }
+    }
+  },
+  "spacing": {
+    "1": { "value": "4px" },
+    "2": { "value": "8px" },
+    "3": { "value": "12px" },
+    "4": { "value": "16px" },
+    "6": { "value": "24px" },
+    "8": { "value": "32px" },
+    "12": { "value": "48px" },
+    "16": { "value": "64px" },
+    "20": { "value": "80px" },
+    "24": { "value": "96px" },
+    "32": { "value": "128px" },
+    "trust": { "value": "20px" },
+    "showcase-grid": { "value": "24px" },
+    "video-player": { "value": "16px" },
+    "calculator-section": { "value": "32px" },
+    "database-filter": { "value": "12px" },
+    "comparison-cell": { "value": "16px" },
+    "scheduler-slot": { "value": "8px" },
+    "footer-section": { "value": "48px" }
+  },
+  "borderRadius": {
+    "none": { "value": "0" },
+    "sm": { "value": "4px" },
+    "base": { "value": "8px" },
+    "md": { "value": "12px" },
+    "lg": { "value": "16px" },
+    "xl": { "value": "24px" },
+    "2xl": { "value": "32px" },
+    "full": { "value": "9999px" },
+    "video-player": { "value": "12px" },
+    "calculator-input": { "value": "8px" },
+    "database-card": { "value": "16px" },
+    "comparison-table": { "value": "12px" },
+    "scheduler-slot": { "value": "8px" }
+  },
+  "boxShadow": {
+    "glow-trust": { "value": "0 0 20px rgba(59, 130, 246, 0.3)" },
+    "glow-success": { "value": "0 0 16px rgba(52, 211, 153, 0.25)" },
+    "glow-social": { "value": "0 0 12px rgba(245, 158, 11, 0.3)" },
+    "glow-advantage": { "value": "0 0 20px rgba(16, 185, 129, 0.4)" },
+    "glow-video": { "value": "0 0 24px rgba(6, 182, 212, 0.3)" },
+    "glow-calculator": { "value": "0 0 20px rgba(59, 130, 246, 0.35)" },
+    "glow-database": { "value": "0 0 16px rgba(99, 102, 241, 0.3)" },
+    "card-hover": { "value": "0 8px 32px rgba(0, 0, 0, 0.4)" },
+    "card-rest": { "value": "0 4px 16px rgba(0, 0, 0, 0.2)" },
+    "hero": { "value": "0 0 60px rgba(59, 130, 246, 0.2)" },
+    "showcase-featured": { "value": "0 12px 40px rgba(0, 0, 0, 0.5)" },
+    "video-controls": { "value": "0 4px 12px rgba(0, 0, 0, 0.6)" },
+    "calculator-panel": { "value": "0 8px 24px rgba(59, 130, 246, 0.2)" },
+    "comparison-row": { "value": "0 2px 8px rgba(34, 197, 94, 0.2)" },
+    "scheduler-available": { "value": "0 2px 8px rgba(16, 185, 129, 0.3)" }
+  },
+  "border": {
+    "trust": { "value": "1px solid rgba(96, 165, 250, 0.3)" },
+    "elevated": { "value": "1px solid rgba(31, 41, 55, 1)" },
+    "subtle": { "value": "1px solid rgba(75, 85, 99, 0.3)" },
+    "advantage": { "value": "2px solid rgba(16, 185, 129, 0.5)" },
+    "video-active": { "value": "2px solid rgba(6, 182, 212, 0.6)" },
+    "calculator-focus": { "value": "2px solid rgba(59, 130, 246, 0.6)" },
+    "database-selected": { "value": "2px solid rgba(99, 102, 241, 0.6)" },
+    "comparison-winner": { "value": "2px solid rgba(34, 197, 94, 0.6)" },
+    "scheduler-selected": { "value": "2px solid rgba(16, 185, 129, 0.6)" }
+  },
+  "animation": {
+    "duration": {
+      "fast": { "value": "200ms" },
+      "normal": { "value": "300ms" },
+      "slow": { "value": "500ms" },
+      "extra-slow": { "value": "800ms" },
+      "video-seek": { "value": "150ms" },
+      "calculator-update": { "value": "250ms" },
+      "database-filter": { "value": "200ms" },
+      "comparison-highlight": { "value": "300ms" },
+      "scheduler-selection": { "value": "200ms" }
+    },
+    "easing": {
+      "trust": { "value": "cubic-bezier(0.4, 0, 0.2, 1)" },
+      "smooth": { "value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)" },
+      "bounce": { "value": "cubic-bezier(0.68, -0.55, 0.265, 1.55)" },
+      "video": { "value": "cubic-bezier(0.4, 0, 0.6, 1)" },
+      "calculator": { "value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)" },
+      "database": { "value": "cubic-bezier(0.4, 0, 0.2, 1)" }
+    },
+    "scale": {
+      "hover": { "value": "1.02" },
+      "active": { "value": "0.98" },
+      "lift": { "value": "1.05" },
+      "video-hover": { "value": "1.03" },
+      "calculator-focus": { "value": "1.01" },
+      "database-select": { "value": "1.02" }
+    },
+    "translate": {
+      "hover-lift": { "value": "-8px" },
+      "micro-lift": { "value": "-2px" },
+      "showcase-lift": { "value": "-12px" },
+      "video-lift": { "value": "-4px" },
+      "calculator-lift": { "value": "-6px" }
+    }
+  },
+  "opacity": {
+    "disabled": { "value": "0.5" },
+    "hover": { "value": "0.8" },
+    "overlay": { "value": "0.6" },
+    "subtle": { "value": "0.1" },
+    "video-overlay": { "value": "0.8" },
+    "calculator-backdrop": { "value": "0.9" },
+    "database-filter": { "value": "0.7" },
+    "comparison-inactive": { "value": "0.6" },
+    "scheduler-unavailable": { "value": "0.3" }
+  },
+  "zIndex": {
+    "dropdown": { "value": "1000" },
+    "sticky": { "value": "1020" },
+    "fixed": { "value": "1030" },
+    "modal": { "value": "1040" },
+    "popover": { "value": "1050" },
+    "tooltip": { "value": "1060" },
+    "video-controls": { "value": "1070" },
+    "calculator-results": { "value": "1080" },
+    "database-filters": { "value": "1090" },
+    "comparison-sticky": { "value": "1100" }
+  },
+  "breakpoint": {
+    "sm": { "value": "640px" },
+    "md": { "value": "768px" },
+    "lg": { "value": "1024px" },
+    "xl": { "value": "1280px" },
+    "2xl": { "value": "1536px" }
+  },
+  "container": {
+    "maxWidth": {
+      "sm": { "value": "640px" },
+      "md": { "value": "768px" },
+      "lg": { "value": "1024px" },
+      "xl": { "value": "1200px" },
+      "hero": { "value": "1400px" },
+      "showcase": { "value": "1300px" },
+      "video-player": { "value": "800px" },
+      "calculator": { "value": "1000px" },
+      "comparison": { "value": "1400px" }
+    }
+  },
+  "component": {
+    "hero": {
+      "height": { "value": "90vh" },
+      "minHeight": { "value": "600px" },
+      "overlayOpacity": { "value": "0.6" }
+    },
+    "card": {
+      "padding": { "value": "32px" },
+      "minHeight": { "value": "240px" },
+      "hoverLift": { "value": "8px" }
+    },
+    "button": {
+      "height": {
+        "sm": { "value": "32px" },
+        "md": { "value": "44px" },
+        "lg": { "value": "56px" },
+        "hero": { "value": "64px" }
+      },
+      "padding": {
+        "sm": { "value": "8px 16px" },
+        "md": { "value": "12px 24px" },
+        "lg": { "value": "16px 32px" },
+        "hero": { "value": "20px 40px" }
+      }
+    },
+    "badge": {
+      "height": { "value": "24px" },
+      "padding": { "value": "4px 8px" },
+      "gap": { "value": "8px" }
+    },
+    "input": {
+      "height": { "value": "44px" },
+      "padding": { "value": "12px 16px" },
+      "focusGlow": { "value": "0 0 0 3px rgba(59, 130, 246, 0.3)" }
+    },
+    "navigation": {
+      "height": { "value": "72px" },
+      "padding": { "value": "0 24px" },
+      "backdropBlur": { "value": "20px" }
+    },
+    "modal": {
+      "backdropOpacity": { "value": "0.8" },
+      "borderRadius": { "value": "16px" },
+      "padding": { "value": "32px" }
+    },
+    "showcase": {
+      "featuredHeight": { "value": "600px" },
+      "cardWidth": { "value": "400px" },
+      "cardHeight": { "value": "300px" },
+      "gridGap": { "value": "24px" },
+      "overlayOpacity": { "value": "0.9" }
+    },
+    "video": {
+      "playerHeight": { "value": "450px" },
+      "thumbnailSize": { "value": "120px" },
+      "controlsHeight": { "value": "48px" },
+      "progressHeight": { "value": "4px" },
+      "overlayPadding": { "value": "24px" }
+    },
+    "calculator": {
+      "panelWidth": { "value": "400px" },
+      "inputHeight": { "value": "48px" },
+      "resultCardHeight": { "value": "120px" },
+      "chartHeight": { "value": "300px" },
+      "sliderHeight": { "value": "32px" }
+    },
+    "database": {
+      "cardWidth": { "value": "200px" },
+      "cardHeight": { "value": "240px" },
+      "filterHeight": { "value": "56px" },
+      "searchHeight": { "value": "44px" },
+      "modalMaxWidth": { "value": "800px" }
+    },
+    "comparison": {
+      "headerHeight": { "value": "60px" },
+      "rowHeight": { "value": "48px" },
+      "cellPadding": { "value": "16px" },
+      "stickyOffset": { "value": "72px" },
+      "highlightWidth": { "value": "3px" }
+    },
+    "scheduler": {
+      "slotHeight": { "value": "40px" },
+      "timeWidth": { "value": "80px" },
+      "calendarCellSize": { "value": "40px" },
+      "modalWidth": { "value": "600px" },
+      "formFieldHeight": { "value": "44px" }
+    },
+    "footer": {
+      "height": { "value": "400px" },
+      "columnWidth": { "value": "200px" },
+      "sectionGap": { "value": "48px" },
+      "linkHeight": { "value": "36px" },
+      "logoHeight": { "value": "32px" }
+    }
+  },
+  "grid": {
+    "columns": {
+      "highlights": { "value": "4" },
+      "testimonials": { "value": "3" },
+      "features": { "value": "2" },
+      "mobile": { "value": "1" },
+      "showcase": { "value": "3" },
+      "video-thumbnails": { "value": "4" },
+      "database-desktop": { "value": "6" },
+      "database-tablet": { "value": "4" },
+      "database-mobile": { "value": "2" },
+      "comparison": { "value": "4" },
+      "footer": { "value": "5" }
+    },
+    "gap": {
+      "tight": { "value": "16px" },
+      "normal": { "value": "24px" },
+      "loose": { "value": "32px" },
+      "sections": { "value": "64px" },
+      "showcase": { "value": "24px" },
+      "video": { "value": "16px" },
+      "database": { "value": "20px" },
+      "footer": { "value": "48px" }
+    }
+  },
+  "interaction": {
+    "hover": {
+      "showcaseScale": { "value": "1.03" },
+      "videoScale": { "value": "1.02" },
+      "calculatorGlow": { "value": "0 0 20px rgba(59, 130, 246, 0.4)" },
+      "databaseLift": { "value": "-4px" },
+      "comparisonHighlight": { "value": "rgba(34, 197, 94, 0.1)" },
+      "schedulerSelect": { "value": "rgba(16, 185, 129, 0.2)" }
+    },
+    "focus": {
+      "videoOutline": { "value": "2px solid rgba(6, 182, 212, 0.8)" },
+      "calculatorOutline": { "value": "2px solid rgba(59, 130, 246, 0.8)" },
+      "databaseOutline": { "value": "2px solid rgba(99, 102, 241, 0.8)" },
+      "schedulerOutline": { "value": "2px solid rgba(16, 185, 129, 0.8)" }
+    },
+    "active": {
+      "showcaseScale": { "value": "0.98" },
+      "videoScale": { "value": "0.99" },
+      "calculatorScale": { "value": "0.98" },
+      "databaseScale": { "value": "0.97" },
+      "schedulerScale": { "value": "0.98" }
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "competitors": [
+    {
+      "name": "Lightmake L4",
+      "isOurProduct": true,
+      "logo": "/images/logos/lightmake-logo.svg"
+    },
+    {
+      "name": "Bambu Lab P2S",
+      "isOurProduct": false,
+      "logo": null
+    },
+    {
+      "name": "Ultimaker S5",
+      "isOurProduct": false,
+      "logo": null
+    },
+    {
+      "name": "Markforged X7",
+      "isOurProduct": false,
+      "logo": null
+    }
+  ],
+  "comparison_categories": [
+    {
+      "category": "Multi-Head Technology",
+      "rows": [
+        {
+          "metric": "Simultaneous Print Heads",
+          "values": ["4 Heads", "1 Head", "1 Head", "1 Head"],
+          "advantage": 0,
+          "importance": "high"
+        },
+        {
+          "metric": "Multi-Head Speed Advantage",
+          "values": ["5x faster", "1x baseline", "1.2x", "1.5x"],
+          "advantage": 0,
+          "importance": "high"
+        }
+      ]
+    },
+    {
+      "category": "Precision & Quality",
+      "rows": [
+        {
+          "metric": "Positioning Accuracy",
+          "values": ["±0.02mm", "±0.1mm", "±0.05mm", "±0.02mm"],
+          "advantage": 0,
+          "importance": "high"
+        },
+        {
+          "metric": "Linear Motor System",
+          "values": ["Dual Motors", "Belt Drive", "Belt Drive", "Proprietary"],
+          "advantage": 0,
+          "importance": "medium"
+        },
+        {
+          "metric": "AI Error Detection",
+          "values": ["Advanced", "Basic", "None", "Basic"],
+          "advantage": 0,
+          "importance": "high"
+        }
+      ]
+    },
+    {
+      "category": "Build Specifications",
+      "rows": [
+        {
+          "metric": "Build Volume",
+          "values": ["300×300×300mm", "256×256×256mm", "330×240×300mm", "330×270×200mm"],
+          "advantage": 0,
+          "importance": "medium"
+        },
+        {
+          "metric": "Heated Chamber",
+          "values": ["Up to 70°C", "Up to 65°C", "Not heated", "Up to 100°C"],
+          "advantage": null,
+          "importance": "medium"
+        }
+      ]
+    },
+    {
+      "category": "Materials Capability",
+      "rows": [
+        {
+          "metric": "Materials Range",
+          "values": ["40+ engineering-grade", "15+ consumer", "25+ mixed", "15+ specialized"],
+          "advantage": 0,
+          "importance": "high"
+        },
+        {
+          "metric": "PEEK/PEKK Support",
+          "values": ["Native", "Not supported", "With upgrade", "Native"],
+          "advantage": null,
+          "importance": "high"
+        },
+        {
+          "metric": "Carbon Fiber Capability",
+          "values": ["Full support", "Limited", "Supported", "Full support"],
+          "advantage": null,
+          "importance": "medium"
+        }
+      ]
+    },
+    {
+      "category": "Enterprise Features",
+      "rows": [
+        {
+          "metric": "Support Response Time",
+          "values": ["<2 hours", "Community", "24 hours", "8 hours"],
+          "advantage": 0,
+          "importance": "high"
+        },
+        {
+          "metric": "Training & Onboarding",
+          "values": ["Comprehensive", "Self-service", "Optional", "Basic"],
+          "advantage": 0,
+          "importance": "medium"
+        },
+        {
+          "metric": "API/Integration",
+          "values": ["Full API", "Limited", "Available", "Limited"],
+          "advantage": 0,
+          "importance": "medium"
+        }
+      ]
+    },
+    {
+      "category": "Total Cost of Ownership",
+      "rows": [
+        {
+          "metric": "Initial Investment",
+          "values": ["$$$ Calculate", "$8,500", "$15,000", "$45,000"],
+          "advantage": null,
+          "importance": "high"
+        },
+        {
+          "metric": "3-Year TCO",
+          "values": ["Calculate ROI", "$12,000", "$22,000", "$65,000"],
+          "advantage": null,
+          "importance": "high"
+        },
+        {
+          "metric": "Cost per Part (batch)",
+          "values": ["60% lower", "Baseline", "+25%", "+150%"],
+          "advantage": 0,
+          "importance": "high"
+        }
+      ]
+    }
+  ]
+}

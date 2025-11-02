@@ -1,0 +1,66 @@
+{
+  "featured_video": {
+    "title": "4-Head Simultaneous Printing in Action",
+    "description": "Watch L4's revolutionary multi-head technology print four identical components simultaneously, achieving 5x faster throughput than single-head systems.",
+    "duration": "1:00",
+    "thumbnail": "/images/video-thumbnails/multi-head-demo.jpg",
+    "video_url": "#",
+    "category": "Multi-Head Technology"
+  },
+  "feature_videos": [
+    {
+      "title": "Linear Motor Precision",
+      "description": "Slow-motion demonstration of L4's linear motor system achieving ±0.02mm accuracy consistently across all print heads.",
+      "duration": "0:30",
+      "thumbnail": "/images/video-thumbnails/linear-motor.jpg",
+      "video_url": "#",
+      "category": "Precision Engineering",
+      "highlights": ["±0.02mm accuracy", "Dual linear motors", "Vibration-free operation"]
+    },
+    {
+      "title": "AI Error Detection & Correction",
+      "description": "Real-time AI monitoring identifying and correcting potential print defects before they occur, ensuring consistent quality.",
+      "duration": "0:30",
+      "thumbnail": "/images/video-thumbnails/ai-detection.jpg",
+      "video_url": "#",
+      "category": "Smart Manufacturing",
+      "highlights": ["Real-time monitoring", "Predictive corrections", "99.8% success rate"]
+    },
+    {
+      "title": "Multi-Material Printing Showcase",
+      "description": "Single print combining PEEK, carbon fiber, and engineering polymers for complex multi-material assemblies.",
+      "duration": "0:45",
+      "thumbnail": "/images/video-thumbnails/multi-material.jpg",
+      "video_url": "#",
+      "category": "Materials Capability",
+      "highlights": ["40+ materials", "Seamless transitions", "Engineering-grade"]
+    },
+    {
+      "title": "Speed Comparison vs Single-Head",
+      "description": "Side-by-side comparison showing L4's 4-head system completing batches 5x faster than traditional single-head printers.",
+      "duration": "0:30",
+      "thumbnail": "/images/video-thumbnails/speed-comparison.jpg",
+      "video_url": "#",
+      "category": "Productivity",
+      "highlights": ["5x faster throughput", "Parallel production", "Consistent quality"]
+    },
+    {
+      "title": "Quality Inspection Process",
+      "description": "Automated quality verification using integrated cameras and measurement systems for enterprise-grade assurance.",
+      "duration": "0:30",
+      "thumbnail": "/images/video-thumbnails/quality-inspection.jpg",
+      "video_url": "#",
+      "category": "Quality Assurance",
+      "highlights": ["Automated inspection", "99.97% accuracy", "Full traceability"]
+    },
+    {
+      "title": "Maintenance & Reliability",
+      "description": "Quick maintenance procedures and self-diagnostic systems ensuring maximum uptime for production environments.",
+      "duration": "0:30",
+      "thumbnail": "/images/video-thumbnails/maintenance.jpg",
+      "video_url": "#",
+      "category": "Reliability",
+      "highlights": ["15-minute maintenance", "Self-diagnostics", "99.5% uptime"]
+    }
+  ]
+}
