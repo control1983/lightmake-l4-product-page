@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { ChevronDown, Play, Star, Award, Globe, Shield } from 'lucide-react'
+import { ChevronDown, Play, Star, Award, Globe, Shield, Truck, Clock } from 'lucide-react'
 
 const HeroSection: React.FC = () => {
   const [isVisible, setIsVisible] = useState(false)
@@ -141,6 +141,24 @@ const HeroSection: React.FC = () => {
                 <Play size={20} />
                 Watch Demo
               </button>
+            </div>
+
+            {/* Trust Signals Below Hero CTAs (NEW) */}
+            <div className="flex flex-wrap justify-center items-center gap-4 text-xs text-text-tertiary mt-6">
+              <div className="flex items-center gap-1">
+                <Shield size={14} className="text-trust-blue" />
+                <span>60-Day Money-Back Guarantee</span>
+              </div>
+              <span>•</span>
+              <div className="flex items-center gap-1">
+                <Star size={14} className="text-trust-social-gold" />
+                <span>0% APR Available</span>
+              </div>
+              <span>•</span>
+              <div className="flex items-center gap-1">
+                <Globe size={14} className="text-trust-blue" />
+                <span>Free Shipping</span>
+              </div>
             </div>
           </div>
         </div>

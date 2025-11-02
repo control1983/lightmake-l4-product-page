@@ -118,6 +118,18 @@ const PricingSection: React.FC = () => {
                 ))}
               </div>
 
+              {/* Trust Signals Above CTA (NEW) */}
+              <div className="mb-4 pb-4 border-b border-border-subtle">
+                <div className="flex items-center gap-3 text-xs text-text-secondary mb-2">
+                  <CheckCircle size={14} className="text-success-400" />
+                  <span>60-Day Money-Back Guarantee</span>
+                </div>
+                <div className="flex items-center gap-3 text-xs text-text-secondary">
+                  <CheckCircle size={14} className="text-success-400" />
+                  <span>0% APR Financing Available</span>
+                </div>
+              </div>
+
               {/* CTA */}
               <button
                 onClick={() => scrollToSection('contact')}

@@ -27,7 +27,7 @@ const Header: React.FC = () => {
     { label: 'Features', id: 'features' },
     { label: 'Technology', id: 'technology' },
     { label: 'Applications', id: 'applications' },
-    { label: 'Gallery', id: 'gallery' },
+    { label: 'Validation', id: 'validation' },
     { label: 'Specifications', id: 'specifications' }
   ]
 

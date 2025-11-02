@@ -85,11 +85,27 @@ const CallToAction: React.FC = () => {
                 const element = document.getElementById('pricing')
                 if (element) element.scrollIntoView({ behavior: 'smooth' })
               }}
-              className="btn btn-primary text-lg px-12 py-4 mb-8 glow inline-flex items-center gap-2"
+              className="btn btn-primary text-lg px-12 py-4 mb-4 glow inline-flex items-center gap-2"
             >
               Get Started Today
               <ArrowRight size={20} />
             </button>
+
+            {/* Trust Signals Below Primary CTA (NEW) */}
+            <div className="flex flex-wrap justify-center items-center gap-6 text-sm text-text-secondary mb-8">
+              <div className="flex items-center gap-2">
+                <Shield size={16} className="text-trust-blue" />
+                <span>60-Day Money-Back Guarantee</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Clock size={16} className="text-trust-blue" />
+                <span>0% APR Financing Available</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Truck size={16} className="text-trust-blue" />
+                <span>Free Shipping (Continental US)</span>
+              </div>
+            </div>
           </div>
 
           {/* Contact Options */}

@@ -14,6 +14,7 @@ import ApplicationsShowcase from './components/ApplicationsShowcase'
 import ProductGallery from './components/ProductGallery'
 import PricingSection from './components/PricingSection'
 import Specifications from './components/Specifications'
+import ThirdPartyValidation from './components/ThirdPartyValidation'
 import CallToAction from './components/CallToAction'
 import Footer from './components/Footer'
 import './App.css'
@@ -36,6 +37,7 @@ function App() {
         <ApplicationsShowcase />
         <ProductGallery />
         <PricingSection />
+        <ThirdPartyValidation />
         <Specifications />
         <CallToAction />
       </main>
